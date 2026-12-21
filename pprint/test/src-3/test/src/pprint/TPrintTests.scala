@@ -91,7 +91,7 @@ object TPrintTests extends TestSuite{
         //TODO: Implicit doesn’t reolve
         // check[{type T = Int}]("{type T = Int}")
 
-        check[Map[_, _]]("Map[_, _]")
+        check[Map[?, ?]]("Map[_, _]")
       }
 
 
